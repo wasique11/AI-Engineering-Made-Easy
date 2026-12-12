@@ -1,0 +1,28 @@
+{
+  "name": "ai-engineering-made-easy",
+  "private": true,
+  "version": "1.0.0",
+  "description": "AI Engineering Made Easy: an interactive, animated AI Engineering course.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "node scripts/build-syllabus.mjs && node scripts/validate-content.mjs && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "syllabus": "node scripts/build-syllabus.mjs",
+    "validate": "node scripts/validate-content.mjs",
+    "coverage": "node scripts/coverage-report.mjs",
+    "test:e2e": "node tests/e2e.mjs",
+    "catalog": "node scripts/animation-catalog.mjs",
+    "links": "node scripts/check-links.mjs"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "vite": "^8.4.2"
+  },
+  "dependencies": {
+    "@fontsource-variable/jetbrains-mono": "^5.3.1"
+  }
+}

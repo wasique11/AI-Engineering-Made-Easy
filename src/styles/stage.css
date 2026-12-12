@@ -1,0 +1,97 @@
+/* Diagram art classes used inside the stage SVG (spec sections 6, 9, 10, 11). */
+.stage-svg text { font-family: var(--font); font-feature-settings: "calt" 0, "liga" 0; }
+.ol { stroke: #211e1b; stroke-width: 1.45; stroke-linejoin: round; stroke-linecap: round; }
+.ol-thin { stroke: #211e1b; stroke-width: 1; stroke-linejoin: round; }
+.contact { fill: #3c2814; }
+html[data-theme=dark] .contact { fill: #000; }
+.slot { stroke: #9fb0cf; stroke-width: 1.2; stroke-linecap: round; opacity: .7; }
+.led { fill: #7fc278; animation: led 1.6s steps(2, jump-none) infinite; }
+.led-b { fill: #efb041; animation-delay: .5s; }
+@keyframes led { 50% { opacity: .25; } }
+.doc-line { stroke: #b0a698; stroke-width: 1.4; stroke-linecap: round; fill: none; }
+.brick { stroke: #211e1b; stroke-opacity: .35; stroke-width: 1; }
+.face-t { fill: #211e1b; }
+.stack-t { fill: var(--ink-2); font-weight: 700; }
+.glyph-bg { fill: var(--c-fbf7f1); stroke: #211e1b; stroke-width: 1.4; }
+.glow { animation: glow 3s ease-in-out infinite; transform-box: fill-box; transform-origin: 50%; }
+@keyframes glow { 50% { filter: brightness(1.25); opacity: .8; } }
+.eye-blink { animation: blink 4.2s infinite; transform-box: fill-box; transform-origin: 50%; }
+@keyframes blink { 0%, 93%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+.spin-slow { animation: spin 3.2s linear infinite; transform-box: fill-box; transform-origin: 50%; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.ent.bob > g { animation: bob 3.2s ease-in-out infinite; }
+@keyframes bob { 50% { translate: 0 -3px; } }
+.ent.shake { animation: shake .5s ease-out; }
+@keyframes shake { 20% { translate: -3px 0; } 40% { translate: 3px 0; } 60% { translate: -2px 0; } 80% { translate: 1px 0; } }
+.ent.is-hl > g { filter: drop-shadow(0 0 5px #7fc278cc); }
+.stage.is-paused .stage-svg *, .stage.is-paused .stage-svg { animation-play-state: paused !important; }
+
+/* Labels (pill style with offset pop shadow) */
+.lbl { transform: scale(var(--ls, 1)); transform-box: fill-box; transform-origin: 50% 0; }
+.lbl-sh { fill: var(--drop); opacity: .85; }
+.lbl-bg { fill: var(--c-fbf7f1); stroke: var(--ink); stroke-width: 1.5; }
+.lbl-t { fill: var(--ink); font-weight: 700; }
+.lbl-ic { stroke: var(--ink); }
+.pill-green .lbl-bg { fill: var(--green); }
+.pill-red .lbl-bg { fill: var(--c-f8d5cf); }
+.pill-amber .lbl-bg { fill: var(--c-fbe5bd); }
+.pill-violet .lbl-bg { fill: var(--violet); }
+.pill-blue .lbl-bg { fill: var(--c-d6e5f6); }
+.tag-bg { stroke: var(--ink); stroke-width: 1.3; }
+html[data-theme=dark] .tag-bg { fill-opacity: .9; }
+.sub-t { fill: var(--muted); font-weight: 600; }
+.note-bg { fill: var(--card); stroke: var(--ink); stroke-width: 1.5; }
+
+/* Panels */
+.panel-bg { stroke: var(--ink); stroke-width: 1.5; }
+.panel-sh { fill: var(--drop); opacity: .9; }
+.panel-hl { fill: none; stroke: #5fae57; stroke-width: 2.4; opacity: .9; stroke-dasharray: 5 4; }
+.panel-title { fill: var(--muted); }
+.panel-title.on-dark, .card-t.on-dark { fill: #e8eefb; }
+.panel-rule { stroke: var(--line); stroke-width: 1; }
+.card-t { fill: var(--ink); }
+.free-t { fill: var(--ink); }
+.halo-t { paint-order: stroke; stroke: var(--c-faf3e9); stroke-width: 3px; stroke-linejoin: round; }
+.pl-grid { stroke: var(--line); stroke-width: .8; }
+.pl-axis { stroke: var(--muted); stroke-width: 1.2; }
+.pl-tick { fill: var(--muted); font-weight: 600; }
+.pl-tick.strong { fill: var(--ink); font-weight: 800; }
+.pl-lab { fill: var(--muted); font-weight: 700; }
+.pl-ptl { fill: var(--ink); }
+.cell { stroke: var(--line-strong); stroke-width: 1; }
+.cell-hl { stroke-width: 1.8; }
+.bracket { fill: none; stroke: var(--ink-2); stroke-width: 1.3; }
+.tok { stroke: var(--ink-2); stroke-width: 1.2; }
+.tok-hl { stroke-width: 2.2; }
+.meter-bg { fill: var(--c-f1e8db); stroke: var(--line-strong); stroke-width: 1; }
+html[data-theme=dark] .panel-bg[fill^="var(--green-tile)"], html[data-theme=dark] .panel-bg[fill^="var(--violet-tile)"] { fill-opacity: 1; }
+
+/* Links */
+.link-path { fill: none; stroke: var(--ink); stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.ls-dashed { stroke-dasharray: 5 4.5; }
+.ls-off { stroke: #b0a698; stroke-width: 1.6; stroke-dasharray: 4 5; }
+.ls-beat { stroke: #3fa456; stroke-width: 2; stroke-dasharray: 1.5 5.5; }
+.ls-cut { stroke: #c0392b; stroke-width: 2; stroke-dasharray: 7 6; }
+.ls-tunnel { stroke: #7fc278; stroke-width: 13; opacity: .3; }
+.ls-infected { stroke: #e5484d; stroke-width: 2.6; stroke-dasharray: 7 6; animation: march .7s linear infinite; }
+.ls-chain { stroke: #c8923a; stroke-width: 5; stroke-dasharray: 8 4; }
+.ls-lane { stroke: var(--line-strong); stroke-width: 2; stroke-dasharray: 6 5; }
+.link-path.is-active { stroke-width: 2.4; stroke-dasharray: 6 5 !important; animation: lane .55s linear infinite; }
+@keyframes march { to { stroke-dashoffset: -13px; } }
+@keyframes lane { to { stroke-dashoffset: -11px; } }
+
+/* Spotlight on settle */
+.spot { fill: #7fc2781f; stroke: #5fae57; stroke-width: 2.4; transform-box: fill-box; transform-origin: 50%; animation: spot 1.5s ease-out forwards; }
+.spot-panel { fill: none; }
+@keyframes spot { 0% { opacity: 0; transform: scale(.75); } 20% { opacity: 1; } 100% { opacity: 0; transform: scale(1.4); } }
+
+/* Packet bursts */
+.burst.ok circle { animation: burst-ok .45s ease-out forwards; transform-box: fill-box; transform-origin: 50%; }
+.burst.bad { animation: burst-bad .65s ease-out forwards; }
+@keyframes burst-ok { from { transform: scale(.8); opacity: 1; } to { transform: scale(2); opacity: 0; } }
+@keyframes burst-bad { 0% { scale: .7; } 40% { scale: 1.25; opacity: 1; } 100% { scale: 2.3; opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .led, .glow, .eye-blink, .spin-slow, .ent.bob > g, .ls-infected, .link-path.is-active { animation: none !important; }
+}
+html[data-motion=reduce] .led, html[data-motion=reduce] .glow, html[data-motion=reduce] .eye-blink, html[data-motion=reduce] .spin-slow, html[data-motion=reduce] .ent.bob > g, html[data-motion=reduce] .ls-infected, html[data-motion=reduce] .link-path.is-active { animation: none !important; }

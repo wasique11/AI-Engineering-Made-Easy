@@ -1,0 +1,3164 @@
+{
+ "adapters-paper": {
+  "url": "https://arxiv.org/abs/1902.00751",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "3b1b-calculus": {
+  "url": "https://www.3blue1brown.com/topics/calculus",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "3b1b-nn": {
+  "url": "https://www.3blue1brown.com/topics/neural-networks",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "3b1b-linalg": {
+  "url": "https://www.3blue1brown.com/topics/linear-algebra",
+  "lessons": 5,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "adamw-paper": {
+  "url": "https://arxiv.org/abs/1711.05101",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "a2a-spec": {
+  "url": "https://a2a-protocol.org/latest/specification/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "adam-paper": {
+  "url": "https://arxiv.org/abs/1412.6980",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "a2a-repo": {
+  "url": "https://github.com/a2aproject/A2A",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "site refused automated check (403)"
+ },
+ "agent-sdk-py-repo": {
+  "url": "https://github.com/anthropics/claude-agent-sdk-python",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "site refused automated check (403)"
+ },
+ "airflow-docs": {
+  "url": "https://airflow.apache.org/docs/apache-airflow/stable/index.html",
+  "lessons": 5,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "agent-sdk-overview": {
+  "url": "https://platform.claude.com/docs/en/agent-sdk/overview",
+  "lessons": 4,
+  "status": "ok",
+  "detail": "200"
+ },
+ "agent-sdk-custom-tools": {
+  "url": "https://platform.claude.com/docs/en/agent-sdk/custom-tools",
+  "lessons": 2,
+  "status": "ok",
+  "detail": "200"
+ },
+ "agent-sdk-secure-deploy": {
+  "url": "https://platform.claude.com/docs/en/agent-sdk/secure-deployment",
+  "lessons": 2,
+  "status": "ok",
+  "detail": "200"
+ },
+ "agent-sdk-permissions": {
+  "url": "https://platform.claude.com/docs/en/agent-sdk/permissions",
+  "lessons": 6,
+  "status": "ok",
+  "detail": "200"
+ },
+ "agent-sdk-hooks": {
+  "url": "https://platform.claude.com/docs/en/agent-sdk/hooks",
+  "lessons": 6,
+  "status": "ok",
+  "detail": "200"
+ },
+ "agent-sdk-python": {
+  "url": "https://platform.claude.com/docs/en/agent-sdk/python",
+  "lessons": 1,
+  "status": "ok",
+  "detail": "200"
+ },
+ "agent-sdk-subagents": {
+  "url": "https://platform.claude.com/docs/en/agent-sdk/subagents",
+  "lessons": 4,
+  "status": "ok",
+  "detail": "200"
+ },
+ "agent-sdk-sessions": {
+  "url": "https://platform.claude.com/docs/en/agent-sdk/sessions",
+  "lessons": 3,
+  "status": "ok",
+  "detail": "200"
+ },
+ "agent-sdk-todos": {
+  "url": "https://platform.claude.com/docs/en/agent-sdk/todo-tracking",
+  "lessons": 2,
+  "status": "ok",
+  "detail": "200"
+ },
+ "ape-paper": {
+  "url": "https://arxiv.org/abs/2211.01910",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "anthropic-context-eng": {
+  "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+  "lessons": 13,
+  "status": "ok",
+  "detail": "200"
+ },
+ "agent-sdk-loop": {
+  "url": "https://platform.claude.com/docs/en/agent-sdk/agent-loop",
+  "lessons": 3,
+  "status": "ok",
+  "detail": "200"
+ },
+ "awq-paper": {
+  "url": "https://arxiv.org/abs/2306.00978",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "anthropic-eval-stats": {
+  "url": "https://www.anthropic.com/research/statistical-approach-to-model-evals",
+  "lessons": 10,
+  "status": "ok",
+  "detail": "200"
+ },
+ "aws-backoff": {
+  "url": "https://aws.amazon.com/blogs/architecture/exponential-backoff-and-jitter/",
+  "lessons": 9,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "anthropic-building-agents": {
+  "url": "https://www.anthropic.com/engineering/building-effective-agents",
+  "lessons": 20,
+  "status": "ok",
+  "detail": "200"
+ },
+ "anthropic-eval-challenges": {
+  "url": "https://www.anthropic.com/research/evaluating-ai-systems",
+  "lessons": 6,
+  "status": "ok",
+  "detail": "200"
+ },
+ "anthropic-batch": {
+  "url": "https://platform.claude.com/docs/en/build-with-claude/batch-processing",
+  "lessons": 1,
+  "status": "ok",
+  "detail": "200"
+ },
+ "anthropic-red-team-paper": {
+  "url": "https://arxiv.org/abs/2209.07858",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "anthropic-agent-evals": {
+  "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+  "lessons": 4,
+  "status": "ok",
+  "detail": "200"
+ },
+ "anthropic-multi-agent": {
+  "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+  "lessons": 6,
+  "status": "ok",
+  "detail": "200"
+ },
+ "beir-paper": {
+  "url": "https://arxiv.org/abs/2104.08663",
+  "lessons": 9,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "asa-pvalues": {
+  "url": "https://www.tandfonline.com/doi/full/10.1080/00031305.2016.1154108",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "attention-paper": {
+  "url": "https://arxiv.org/abs/1706.03762",
+  "lessons": 10,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "azure-circuit-breaker": {
+  "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "anthropic-writing-tools": {
+  "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+  "lessons": 7,
+  "status": "ok",
+  "detail": "200"
+ },
+ "anthropic-contextual-retrieval": {
+  "url": "https://www.anthropic.com/news/contextual-retrieval",
+  "lessons": 12,
+  "status": "ok",
+  "detail": "200"
+ },
+ "azure-gateway-routing": {
+  "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/gateway-routing",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "backprop-nature": {
+  "url": "https://www.nature.com/articles/323533a0",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "bm25-paper": {
+  "url": "https://www.nowpublishers.com/article/Details/INR-019",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "badnets-paper": {
+  "url": "https://arxiv.org/abs/1708.06733",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "bahdanau-paper": {
+  "url": "https://arxiv.org/abs/1409.0473",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "bash-manual": {
+  "url": "https://www.gnu.org/software/bash/manual/bash.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "batchnorm-paper": {
+  "url": "https://arxiv.org/abs/1502.03167",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "bergstra-random-search": {
+  "url": "https://jmlr.org/papers/v13/bergstra12a.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "bert-paper": {
+  "url": "https://arxiv.org/abs/1810.04805",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "bertscore-paper": {
+  "url": "https://arxiv.org/abs/1904.09675",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "bfcl": {
+  "url": "https://gorilla.cs.berkeley.edu/leaderboard.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "bleu-paper": {
+  "url": "https://aclanthology.org/P02-1040/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "bootstrap-efron": {
+  "url": "https://projecteuclid.org/journals/annals-of-statistics/volume-7/issue-1/Bootstrap-Methods-Another-Look-at-the-Jackknife/10.1214/aos/1176344552.full",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "bpe-paper": {
+  "url": "https://arxiv.org/abs/1508.07909",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "breiman-rf": {
+  "url": "https://link.springer.com/article/10.1023/A:1010933404324",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "bs4-docs": {
+  "url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "celery": {
+  "url": "https://docs.celeryq.dev/en/stable/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "checklist-paper": {
+  "url": "https://aclanthology.org/2020.acl-main.442/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "chinchilla-paper": {
+  "url": "https://arxiv.org/abs/2203.15556",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "christiano-rlhf": {
+  "url": "https://arxiv.org/abs/1706.03741",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "chroma-docs": {
+  "url": "https://docs.trychroma.com/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "claude-api-overview": {
+  "url": "https://platform.claude.com/docs/en/api/overview",
+  "lessons": 7,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-api-versions": {
+  "url": "https://platform.claude.com/docs/en/api/versioning",
+  "lessons": 1,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-consistency": {
+  "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/increase-consistency",
+  "lessons": 1,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-citations": {
+  "url": "https://platform.claude.com/docs/en/build-with-claude/citations",
+  "lessons": 6,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-code-exec": {
+  "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool",
+  "lessons": 1,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-define-tools": {
+  "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools",
+  "lessons": 11,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-context-windows": {
+  "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+  "lessons": 7,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-errors": {
+  "url": "https://platform.claude.com/docs/en/api/errors",
+  "lessons": 11,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-deprecations": {
+  "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+  "lessons": 1,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-batch": {
+  "url": "https://platform.claude.com/docs/en/build-with-claude/batch-processing",
+  "lessons": 1,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-embeddings": {
+  "url": "https://platform.claude.com/docs/en/build-with-claude/embeddings",
+  "lessons": 5,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-bedrock": {
+  "url": "https://platform.claude.com/docs/en/build-with-claude/claude-on-amazon-bedrock",
+  "lessons": 1,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-context-editing": {
+  "url": "https://platform.claude.com/docs/en/build-with-claude/context-editing",
+  "lessons": 4,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-evals": {
+  "url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
+  "lessons": 26,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-extended-thinking": {
+  "url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking",
+  "lessons": 1,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-foundry": {
+  "url": "https://platform.claude.com/docs/en/build-with-claude/claude-in-microsoft-foundry",
+  "lessons": 1,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-model-ids": {
+  "url": "https://platform.claude.com/docs/en/about-claude/models/model-ids-and-versions",
+  "lessons": 1,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-handle-tool-calls": {
+  "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls",
+  "lessons": 5,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-jailbreaks": {
+  "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks",
+  "lessons": 5,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-memory-tool": {
+  "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool",
+  "lessons": 4,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-eval-tool": {
+  "url": "https://platform.claude.com/docs/en/test-and-evaluate/eval-tool",
+  "lessons": 1,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-models": {
+  "url": "https://platform.claude.com/docs/en/models/overview",
+  "lessons": 8,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-pricing": {
+  "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+  "lessons": 4,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-prompt-best": {
+  "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+  "lessons": 15,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-prompting": {
+  "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
+  "lessons": 6,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-prompt-leak": {
+  "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-prompt-leak",
+  "lessons": 2,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-reduce-hallucinations": {
+  "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+  "lessons": 5,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-reduce-latency": {
+  "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency",
+  "lessons": 2,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-rate-limits": {
+  "url": "https://platform.claude.com/docs/en/api/rate-limits",
+  "lessons": 11,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-remote-mcp": {
+  "url": "https://platform.claude.com/docs/en/agents-and-tools/remote-mcp-servers",
+  "lessons": 1,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-pdf": {
+  "url": "https://platform.claude.com/docs/en/build-with-claude/pdf-support",
+  "lessons": 1,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-structured-outputs": {
+  "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+  "lessons": 4,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-streaming": {
+  "url": "https://platform.claude.com/docs/en/build-with-claude/streaming",
+  "lessons": 5,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-tool-use": {
+  "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+  "lessons": 12,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-prompt-caching": {
+  "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+  "lessons": 6,
+  "status": "ok",
+  "detail": "200"
+ },
+ "claude-token-counting": {
+  "url": "https://platform.claude.com/docs/en/build-with-claude/token-counting",
+  "lessons": 4,
+  "status": "ok",
+  "detail": "200"
+ },
+ "clip-paper": {
+  "url": "https://arxiv.org/abs/2103.00020",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "colbert-paper": {
+  "url": "https://arxiv.org/abs/2004.12832",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "claude-success-criteria": {
+  "url": "https://platform.claude.com/docs/en/test-and-evaluate/define-success",
+  "lessons": 6,
+  "status": "ok",
+  "detail": "200"
+ },
+ "compose-docs": {
+  "url": "https://docs.docker.com/compose/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "claude-vision": {
+  "url": "https://platform.claude.com/docs/en/build-with-claude/vision",
+  "lessons": 6,
+  "status": "ok",
+  "detail": "200"
+ },
+ "compose-spec": {
+  "url": "https://docs.docker.com/reference/compose-file/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "claude-vertex": {
+  "url": "https://platform.claude.com/docs/en/build-with-claude/claude-on-vertex-ai",
+  "lessons": 1,
+  "status": "ok",
+  "detail": "200"
+ },
+ "cs231n": {
+  "url": "https://cs231n.github.io/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "conll2003": {
+  "url": "https://aclanthology.org/W03-0419/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "claude-usage-cost-api": {
+  "url": "https://platform.claude.com/docs/en/build-with-claude/usage-cost-api",
+  "lessons": 5,
+  "status": "ok",
+  "detail": "200"
+ },
+ "cs231n-backprop": {
+  "url": "https://cs231n.github.io/optimization-2/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "cs231n-cnn": {
+  "url": "https://cs231n.github.io/convolutional-networks/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "cuda-guide": {
+  "url": "https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "d2l": {
+  "url": "https://d2l.ai/",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "d2l-autograd": {
+  "url": "https://d2l.ai/chapter_preliminaries/autograd.html",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "d2l-calculus": {
+  "url": "https://d2l.ai/chapter_preliminaries/calculus.html",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "d2l-cnn": {
+  "url": "https://d2l.ai/chapter_convolutional-neural-networks/index.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "d2l-gd": {
+  "url": "https://d2l.ai/chapter_optimization/gd.html",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "d2l-linalg": {
+  "url": "https://d2l.ai/chapter_preliminaries/linear-algebra.html",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "d2l-optim": {
+  "url": "https://d2l.ai/chapter_optimization/index.html",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "d2l-mlp": {
+  "url": "https://d2l.ai/chapter_multilayer-perceptrons/index.html",
+  "lessons": 8,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "d2l-prob": {
+  "url": "https://d2l.ai/chapter_preliminaries/probability.html",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "d2l-rnn": {
+  "url": "https://d2l.ai/chapter_recurrent-neural-networks/index.html",
+  "lessons": 5,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "d2l-transformer": {
+  "url": "https://d2l.ai/chapter_attention-mechanisms-and-transformers/index.html",
+  "lessons": 5,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "datasheets": {
+  "url": "https://arxiv.org/abs/1803.09010",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "dbt-docs": {
+  "url": "https://docs.getdbt.com/docs/introduction",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "debezium": {
+  "url": "https://debezium.io/documentation/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "delta-docs": {
+  "url": "https://docs.delta.io/latest/index.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "dependabot": {
+  "url": "https://docs.github.com/en/code-security/dependabot",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "distracted-paper": {
+  "url": "https://arxiv.org/abs/2302.00093",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "dlbook": {
+  "url": "https://www.deeplearningbook.org/",
+  "lessons": 6,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "dlbook-linalg": {
+  "url": "https://www.deeplearningbook.org/contents/linear_algebra.html",
+  "lessons": 7,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "dlbook-numerical": {
+  "url": "https://www.deeplearningbook.org/contents/numerical.html",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "dlbook-prob": {
+  "url": "https://www.deeplearningbook.org/contents/prob.html",
+  "lessons": 7,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "docker-build-best": {
+  "url": "https://docs.docker.com/build/building/best-practices/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "docker-compose": {
+  "url": "https://docs.docker.com/compose/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "docker-multistage": {
+  "url": "https://docs.docker.com/build/building/multi-stage/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "docker-overview": {
+  "url": "https://docs.docker.com/get-started/docker-overview/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "docker-secrets": {
+  "url": "https://docs.docker.com/compose/how-tos/use-secrets/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "dockerfile-ref": {
+  "url": "https://docs.docker.com/reference/dockerfile/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "dp-book": {
+  "url": "https://www.cis.upenn.edu/~aaroth/Papers/privacybook.pdf",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "dpo-paper": {
+  "url": "https://arxiv.org/abs/2305.18290",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "dpr-paper": {
+  "url": "https://arxiv.org/abs/2004.04906",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "dspy-paper": {
+  "url": "https://arxiv.org/abs/2310.03714",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "dropout-paper": {
+  "url": "https://jmlr.org/papers/v15/srivastava14a.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "duckdb-docs": {
+  "url": "https://duckdb.org/docs/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "dvc-docs": {
+  "url": "https://dvc.org/doc",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "embedding-inversion-paper": {
+  "url": "https://arxiv.org/abs/2310.06816",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "equal-opportunity-paper": {
+  "url": "https://arxiv.org/abs/1610.02413",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "esl": {
+  "url": "https://hastie.su.domains/ElemStatLearn/",
+  "lessons": 6,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "ewc-paper": {
+  "url": "https://arxiv.org/abs/1612.00796",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "extracting-training-data-paper": {
+  "url": "https://arxiv.org/abs/2012.07805",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "eu-ai-act": {
+  "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "factscore-paper": {
+  "url": "https://arxiv.org/abs/2305.14251",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "fairlearn": {
+  "url": "https://fairlearn.org/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "faiss-paper": {
+  "url": "https://arxiv.org/abs/2401.08281",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "fairml-book": {
+  "url": "https://fairmlbook.org/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "fastapi": {
+  "url": "https://fastapi.tiangolo.com/",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "fastapi-async": {
+  "url": "https://fastapi.tiangolo.com/async/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "fastapi-bg": {
+  "url": "https://fastapi.tiangolo.com/tutorial/background-tasks/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "fastapi-deploy-concepts": {
+  "url": "https://fastapi.tiangolo.com/deployment/concepts/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "fastapi-docker": {
+  "url": "https://fastapi.tiangolo.com/deployment/docker/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "fastapi-errors": {
+  "url": "https://fastapi.tiangolo.com/tutorial/handling-errors/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "fastapi-lifespan": {
+  "url": "https://fastapi.tiangolo.com/advanced/events/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "fastapi-security": {
+  "url": "https://fastapi.tiangolo.com/tutorial/security/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "fastapi-testing": {
+  "url": "https://fastapi.tiangolo.com/tutorial/testing/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "fastapi-ws": {
+  "url": "https://fastapi.tiangolo.com/advanced/websockets/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "fastapi-tutorial": {
+  "url": "https://fastapi.tiangolo.com/tutorial/",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "fawcett-roc": {
+  "url": "https://doi.org/10.1016/j.patrec.2005.10.010",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "fastapi-settings": {
+  "url": "https://fastapi.tiangolo.com/advanced/settings/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "flamingo-paper": {
+  "url": "https://arxiv.org/abs/2204.14198",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "flan-paper": {
+  "url": "https://arxiv.org/abs/2109.01652",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "flashattention-paper": {
+  "url": "https://arxiv.org/abs/2205.14135",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "flink-concepts": {
+  "url": "https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "foundation-models-paper": {
+  "url": "https://arxiv.org/abs/2108.07258",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "fowler-circuit-breaker": {
+  "url": "https://martinfowler.com/bliki/CircuitBreaker.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "friedman-gbm": {
+  "url": "https://projecteuclid.org/journals/annals-of-statistics/volume-29/issue-5/Greedy-function-approximation-A-gradient-boosting-machine/10.1214/aos/1013203451.full",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "frugalgpt-paper": {
+  "url": "https://arxiv.org/abs/2305.05176",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "gelu-paper": {
+  "url": "https://arxiv.org/abs/1606.08415",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "gdpr": {
+  "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+  "lessons": 5,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "generative-agents-paper": {
+  "url": "https://arxiv.org/abs/2304.03442",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "gh-actions": {
+  "url": "https://docs.github.com/en/actions",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "gh-actions-secrets": {
+  "url": "https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "gh-environments": {
+  "url": "https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "git-book": {
+  "url": "https://git-scm.com/book/en/v2",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "github-flow": {
+  "url": "https://docs.github.com/en/get-started/using-github/github-flow",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "github-pr": {
+  "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "google-ml-classification": {
+  "url": "https://developers.google.com/machine-learning/crash-course/classification",
+  "lessons": 11,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "google-ml-data": {
+  "url": "https://developers.google.com/machine-learning/crash-course/numerical-data",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "google-ml-imbalanced": {
+  "url": "https://developers.google.com/machine-learning/crash-course/overfitting/imbalanced-datasets",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "google-ml-intro": {
+  "url": "https://developers.google.com/machine-learning/intro-to-ml",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "google-mlops-cd": {
+  "url": "https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning",
+  "lessons": 11,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "google-mlcc": {
+  "url": "https://developers.google.com/machine-learning/crash-course",
+  "lessons": 7,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "google-ml-overfitting": {
+  "url": "https://developers.google.com/machine-learning/crash-course/overfitting",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "gpt2-paper": {
+  "url": "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "gpt3-paper": {
+  "url": "https://arxiv.org/abs/2005.14165",
+  "lessons": 5,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "gptq-paper": {
+  "url": "https://arxiv.org/abs/2210.17323",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "grad-checkpoint-paper": {
+  "url": "https://arxiv.org/abs/1604.06174",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "gx-docs": {
+  "url": "https://docs.greatexpectations.io/docs/home/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "gymnasium": {
+  "url": "https://gymnasium.farama.org/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "hallucination-survey": {
+  "url": "https://arxiv.org/abs/2311.05232",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "helm-paper": {
+  "url": "https://arxiv.org/abs/2211.09110",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "hf-chat-templates": {
+  "url": "https://huggingface.co/docs/transformers/chat_templating",
+  "lessons": 7,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "hf-generation": {
+  "url": "https://huggingface.co/docs/transformers/generation_strategies",
+  "lessons": 6,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "hf-gpu-training": {
+  "url": "https://huggingface.co/docs/transformers/main/en/perf_train_gpu_one",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "hf-datasets": {
+  "url": "https://huggingface.co/docs/datasets/index",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "hf-hub-docs": {
+  "url": "https://huggingface.co/docs/hub/index",
+  "lessons": 5,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "hf-llm-course": {
+  "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+  "lessons": 15,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "hf-llm-optims": {
+  "url": "https://huggingface.co/docs/transformers/main/en/llm_optims",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "hf-model-cards": {
+  "url": "https://huggingface.co/docs/hub/model-cards",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "hf-peft": {
+  "url": "https://huggingface.co/docs/peft/index",
+  "lessons": 5,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "hf-pipelines": {
+  "url": "https://huggingface.co/docs/transformers/main_classes/pipelines",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "hf-quantization": {
+  "url": "https://huggingface.co/docs/transformers/main/en/quantization/overview",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "hf-rlhf-blog": {
+  "url": "https://huggingface.co/blog/rlhf",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "hf-tokenizers": {
+  "url": "https://huggingface.co/docs/tokenizers/index",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "hf-trl-sft": {
+  "url": "https://huggingface.co/docs/trl/sft_trainer",
+  "lessons": 5,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "hf-transformers": {
+  "url": "https://huggingface.co/docs/transformers/index",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "hnsw-paper": {
+  "url": "https://arxiv.org/abs/1603.09320",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "hyde-paper": {
+  "url": "https://arxiv.org/abs/2212.10496",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "iceberg-docs": {
+  "url": "https://iceberg.apache.org/docs/latest/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "ifeval-paper": {
+  "url": "https://arxiv.org/abs/2311.07911",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "ignore-previous-prompt-paper": {
+  "url": "https://arxiv.org/abs/2211.09527",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "illustrated-transformer": {
+  "url": "https://jalammar.github.io/illustrated-transformer/",
+  "lessons": 5,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "imagebind-paper": {
+  "url": "https://arxiv.org/abs/2305.05665",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "imblearn": {
+  "url": "https://imbalanced-learn.org/stable/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "indirect-injection-paper": {
+  "url": "https://arxiv.org/abs/2302.12173",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "instructgpt": {
+  "url": "https://arxiv.org/abs/2203.02155",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "instructgpt-paper": {
+  "url": "https://arxiv.org/abs/2203.02155",
+  "lessons": 7,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "instruction-hierarchy-paper": {
+  "url": "https://arxiv.org/abs/2404.13208",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "interpretable-ml-book": {
+  "url": "https://christophm.github.io/interpretable-ml-book/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "ir-book": {
+  "url": "https://nlp.stanford.edu/IR-book/",
+  "lessons": 12,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "islp": {
+  "url": "https://www.statlearning.com/",
+  "lessons": 18,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "iso-42001": {
+  "url": "https://www.iso.org/standard/81230.html",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "json-rpc": {
+  "url": "https://www.jsonrpc.org/specification",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "jsonl": {
+  "url": "https://jsonlines.org/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "k8s-hpa": {
+  "url": "https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "kafka-docs": {
+  "url": "https://kafka.apache.org/documentation/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "kapoor-leakage": {
+  "url": "https://arxiv.org/abs/2207.07048",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "karpathy-recipe": {
+  "url": "https://karpathy.github.io/2019/04/25/recipe/",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "kohavi-experiments": {
+  "url": "https://link.springer.com/article/10.1007/s10618-008-0114-1",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "label-studio": {
+  "url": "https://labelstud.io/guide/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "langgraph-persistence": {
+  "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "layernorm-paper": {
+  "url": "https://arxiv.org/abs/1607.06450",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "leakage-paper": {
+  "url": "https://dl.acm.org/doi/10.1145/2382577.2382579",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "lecun-cnn": {
+  "url": "https://ieeexplore.ieee.org/document/726791",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "json-schema": {
+  "url": "https://json-schema.org/understanding-json-schema",
+  "lessons": 6,
+  "status": "ok",
+  "detail": "200"
+ },
+ "lightgbm-docs": {
+  "url": "https://lightgbm.readthedocs.io/en/stable/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "lima-paper": {
+  "url": "https://arxiv.org/abs/2305.11206",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "lime-paper": {
+  "url": "https://arxiv.org/abs/1602.04938",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "llava-paper": {
+  "url": "https://arxiv.org/abs/2304.08485",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "llm-int8-paper": {
+  "url": "https://arxiv.org/abs/2208.07339",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "llm-judge-paper": {
+  "url": "https://arxiv.org/abs/2306.05685",
+  "lessons": 7,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "llmlingua-paper": {
+  "url": "https://arxiv.org/abs/2310.05736",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "lmarena": {
+  "url": "https://lmarena.ai/",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "lora-paper": {
+  "url": "https://arxiv.org/abs/2106.09685",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "lost-in-middle": {
+  "url": "https://arxiv.org/abs/2307.03172",
+  "lessons": 9,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "lstm-paper": {
+  "url": "https://doi.org/10.1162/neco.1997.9.8.1735",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "many-shot-jailbreaking": {
+  "url": "https://www.anthropic.com/research/many-shot-jailbreaking",
+  "lessons": 1,
+  "status": "ok",
+  "detail": "200"
+ },
+ "matplotlib-docs": {
+  "url": "https://matplotlib.org/stable/users/index.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "martinfowler-ci": {
+  "url": "https://martinfowler.com/articles/continuousIntegration.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "matplotlib-quickstart": {
+  "url": "https://matplotlib.org/stable/users/explain/quick_start.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mcp-architecture": {
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mcp-auth-security": {
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/security-considerations",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mcp-authorization": {
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mcp-changelog": {
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mcp-intro": {
+  "url": "https://modelcontextprotocol.io/docs/getting-started/intro",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mcp-python-sdk": {
+  "url": "https://github.com/modelcontextprotocol/python-sdk",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "site refused automated check (403)"
+ },
+ "mcp-lifecycle": {
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/discover",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mcp-local-security": {
+  "url": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/local-server-security",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mcp-mrtr": {
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/patterns/mrtr",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mcp-prompts-spec": {
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/prompts",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mcp-python-sdk-docs": {
+  "url": "https://py.sdk.modelcontextprotocol.io/v2/",
+  "lessons": 5,
+  "status": "ok",
+  "detail": "200"
+ },
+ "mcp-resources-spec": {
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/resources",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mcp-security": {
+  "url": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mcp-tools-spec": {
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+  "lessons": 5,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mcp-transports": {
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mdn-429": {
+  "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mdn-http": {
+  "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mdn-sse": {
+  "url": "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mdn-status": {
+  "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mdn-ws": {
+  "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mitre-atlas": {
+  "url": "https://atlas.mitre.org/",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "memgpt-paper": {
+  "url": "https://arxiv.org/abs/2310.08560",
+  "lessons": 5,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mrl-paper": {
+  "url": "https://arxiv.org/abs/2205.13147",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mit-1806": {
+  "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mypy": {
+  "url": "https://mypy.readthedocs.io/en/stable/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mixed-precision-paper": {
+  "url": "https://arxiv.org/abs/1710.03740",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "ml-tech-debt": {
+  "url": "https://research.google/pubs/hidden-technical-debt-in-machine-learning-systems/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "ml-test-score": {
+  "url": "https://research.google/pubs/pub46555/",
+  "lessons": 6,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mlflow-tracking": {
+  "url": "https://mlflow.org/docs/latest/ml/tracking/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mlflow-registry": {
+  "url": "https://mlflow.org/docs/latest/ml/model-registry",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mml-book": {
+  "url": "https://mml-book.github.io/",
+  "lessons": 15,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "model-cards-paper": {
+  "url": "https://arxiv.org/abs/1810.03993",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mongodb-docs": {
+  "url": "https://www.mongodb.com/docs/manual/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "monobert-paper": {
+  "url": "https://arxiv.org/abs/1901.04085",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "mteb": {
+  "url": "https://huggingface.co/spaces/mteb/leaderboard",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "nist-ai-600-1": {
+  "url": "https://doi.org/10.6028/NIST.AI.600-1",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "nist-ai-rmf": {
+  "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+  "lessons": 7,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "nist-cloud-def": {
+  "url": "https://csrc.nist.gov/pubs/sp/800/145/final",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "nist-eda": {
+  "url": "https://www.itl.nist.gov/div898/handbook/eda/eda.htm",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "nist-handbook": {
+  "url": "https://www.itl.nist.gov/div898/handbook/",
+  "lessons": 5,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "nist-privacy": {
+  "url": "https://www.nist.gov/privacy-framework",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "nist-ssdf": {
+  "url": "https://csrc.nist.gov/pubs/sp/800/218/final",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "nucleus-paper": {
+  "url": "https://arxiv.org/abs/1904.09751",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "numpy-broadcasting": {
+  "url": "https://numpy.org/doc/stable/user/basics.broadcasting.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "numpy-fft": {
+  "url": "https://numpy.org/doc/stable/reference/routines.fft.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "numpy-linalg": {
+  "url": "https://numpy.org/doc/stable/reference/routines.linalg.html",
+  "lessons": 7,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "numpy-quickstart": {
+  "url": "https://numpy.org/doc/stable/user/quickstart.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "numpy-save": {
+  "url": "https://numpy.org/doc/stable/reference/generated/numpy.save.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "olah-lstm": {
+  "url": "https://colah.github.io/posts/2015-08-Understanding-LSTMs/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "otel-genai": {
+  "url": "https://github.com/open-telemetry/semantic-conventions-genai",
+  "lessons": 6,
+  "status": "unreachable",
+  "detail": "site refused automated check (403)"
+ },
+ "otel-genai-spans": {
+  "url": "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-spans.md",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "site refused automated check (403)"
+ },
+ "openintro-stats": {
+  "url": "https://www.openintro.org/book/os/",
+  "lessons": 14,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "openlineage": {
+  "url": "https://openlineage.io/docs/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "opentelemetry": {
+  "url": "https://opentelemetry.io/docs/",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "optuna": {
+  "url": "https://optuna.readthedocs.io/en/stable/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "osi-osaid": {
+  "url": "https://opensource.org/ai/open-source-ai-definition",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "otel-python": {
+  "url": "https://opentelemetry.io/docs/languages/python/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "owasp-access-control": {
+  "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+  "lessons": 9,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "owasp-agentic": {
+  "url": "https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/",
+  "lessons": 12,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "owasp-dos-cheatsheet": {
+  "url": "https://cheatsheetseries.owasp.org/cheatsheets/Denial_of_Service_Cheat_Sheet.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "owasp-api-top10": {
+  "url": "https://owasp.org/API-Security/",
+  "lessons": 7,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "owasp-auth": {
+  "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "owasp-authz-cheatsheet": {
+  "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+  "lessons": 5,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pandas-dtypes": {
+  "url": "https://pandas.pydata.org/docs/user_guide/basics.html#dtypes",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pandas-missing": {
+  "url": "https://pandas.pydata.org/docs/user_guide/missing_data.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "owasp-llm-top10": {
+  "url": "https://genai.owasp.org/llm-top-10/",
+  "lessons": 29,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "owasp-logging-cheatsheet": {
+  "url": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "owasp-secrets": {
+  "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+  "lessons": 7,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "owasp-sqli": {
+  "url": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "owasp-threat-modeling": {
+  "url": "https://owasp.org/www-community/Threat_Modeling",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "owasp-xss-cheatsheet": {
+  "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pandas-10min": {
+  "url": "https://pandas.pydata.org/docs/user_guide/10min.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pandas-dedup": {
+  "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop_duplicates.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pandas-groupby": {
+  "url": "https://pandas.pydata.org/docs/user_guide/groupby.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pandas-guide": {
+  "url": "https://pandas.pydata.org/docs/user_guide/index.html",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pandas-io": {
+  "url": "https://pandas.pydata.org/docs/user_guide/io.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pandas-text": {
+  "url": "https://pandas.pydata.org/docs/user_guide/text.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pandas-viz": {
+  "url": "https://pandas.pydata.org/docs/user_guide/visualization.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "parquet-docs": {
+  "url": "https://parquet.apache.org/docs/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pdf-spec": {
+  "url": "https://pdfa.org/resource/iso-32000-pdf/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pep-484": {
+  "url": "https://peps.python.org/pep-0484/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pip-audit": {
+  "url": "https://pypi.org/project/pip-audit/",
+  "lessons": 1,
+  "status": "ok",
+  "detail": "200"
+ },
+ "pg-ddl-constraints": {
+  "url": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pg-explain": {
+  "url": "https://www.postgresql.org/docs/current/using-explain.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pg-indexes": {
+  "url": "https://www.postgresql.org/docs/current/indexes.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pgvector": {
+  "url": "https://github.com/pgvector/pgvector",
+  "lessons": 12,
+  "status": "unreachable",
+  "detail": "site refused automated check (403)"
+ },
+ "pg-json": {
+  "url": "https://www.postgresql.org/docs/current/datatype-json.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pg-mvcc": {
+  "url": "https://www.postgresql.org/docs/current/mvcc.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pg-rls": {
+  "url": "https://www.postgresql.org/docs/current/ddl-rowsecurity.html",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pg-sql": {
+  "url": "https://www.postgresql.org/docs/current/sql.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pg-tutorial": {
+  "url": "https://www.postgresql.org/docs/current/tutorial.html",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pillow-docs": {
+  "url": "https://pillow.readthedocs.io/en/stable/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "plan-and-solve-paper": {
+  "url": "https://arxiv.org/abs/2305.04091",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "poisonedrag-paper": {
+  "url": "https://arxiv.org/abs/2402.07867",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "poisoning-web-scale-paper": {
+  "url": "https://arxiv.org/abs/2302.10149",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "prometheus-client-python": {
+  "url": "https://prometheus.github.io/client_python/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pq-paper": {
+  "url": "https://ieeexplore.ieee.org/document/5432202",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "presidio": {
+  "url": "https://microsoft.github.io/presidio/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-datastructures": {
+  "url": "https://docs.python.org/3/tutorial/datastructures.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "prometheus-metric-types": {
+  "url": "https://prometheus.io/docs/concepts/metric_types/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-floating": {
+  "url": "https://docs.python.org/3/tutorial/floatingpoint.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "prompt-report": {
+  "url": "https://arxiv.org/abs/2406.06608",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "prompt-tuning-paper": {
+  "url": "https://arxiv.org/abs/2104.08691",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-asyncio": {
+  "url": "https://docs.python.org/3/library/asyncio.html",
+  "lessons": 7,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-classes": {
+  "url": "https://docs.python.org/3/tutorial/classes.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-contextlib": {
+  "url": "https://docs.python.org/3/library/contextlib.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-concurrent": {
+  "url": "https://docs.python.org/3/library/concurrent.futures.html",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-copy": {
+  "url": "https://docs.python.org/3/library/copy.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-dataclasses": {
+  "url": "https://docs.python.org/3/library/dataclasses.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-decimal": {
+  "url": "https://docs.python.org/3/library/decimal.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-errors": {
+  "url": "https://docs.python.org/3/tutorial/errors.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-functools": {
+  "url": "https://docs.python.org/3/library/functools.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-graphlib": {
+  "url": "https://docs.python.org/3/library/graphlib.html",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-functional": {
+  "url": "https://docs.python.org/3/howto/functional.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-hashlib": {
+  "url": "https://docs.python.org/3/library/hashlib.html",
+  "lessons": 7,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-hmac": {
+  "url": "https://docs.python.org/3/library/hmac.html",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-html": {
+  "url": "https://docs.python.org/3/library/html.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-htmlparser": {
+  "url": "https://docs.python.org/3/library/html.parser.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-json": {
+  "url": "https://docs.python.org/3/library/json.html",
+  "lessons": 6,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-logging": {
+  "url": "https://docs.python.org/3/howto/logging.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-logging-cookbook": {
+  "url": "https://docs.python.org/3/howto/logging-cookbook.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-modules": {
+  "url": "https://docs.python.org/3/tutorial/modules.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-os": {
+  "url": "https://docs.python.org/3/library/os.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-packaging": {
+  "url": "https://packaging.python.org/en/latest/",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-pickle": {
+  "url": "https://docs.python.org/3/library/pickle.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-secrets": {
+  "url": "https://docs.python.org/3/library/secrets.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-re": {
+  "url": "https://docs.python.org/3/library/re.html",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-pdb": {
+  "url": "https://docs.python.org/3/library/pdb.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-sqlite3": {
+  "url": "https://docs.python.org/3/library/sqlite3.html",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-stdtypes": {
+  "url": "https://docs.python.org/3/library/stdtypes.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-string-template": {
+  "url": "https://docs.python.org/3/library/string.html#template-strings",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-subprocess": {
+  "url": "https://docs.python.org/3/library/subprocess.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-tutorial": {
+  "url": "https://docs.python.org/3/tutorial/index.html",
+  "lessons": 5,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-typing": {
+  "url": "https://docs.python.org/3/library/typing.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-unicodedata": {
+  "url": "https://docs.python.org/3/library/unicodedata.html",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-unittest": {
+  "url": "https://docs.python.org/3/library/unittest.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-unittest-mock": {
+  "url": "https://docs.python.org/3/library/unittest.mock.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-venv": {
+  "url": "https://docs.python.org/3/library/venv.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "py-wave": {
+  "url": "https://docs.python.org/3/library/wave.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pydantic": {
+  "url": "https://docs.pydantic.dev/latest/",
+  "lessons": 6,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pydantic-settings": {
+  "url": "https://docs.pydantic.dev/latest/concepts/pydantic_settings/",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pydantic-models": {
+  "url": "https://docs.pydantic.dev/latest/concepts/models/",
+  "lessons": 6,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pydantic-validators": {
+  "url": "https://docs.pydantic.dev/latest/concepts/validators/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pyproject": {
+  "url": "https://packaging.python.org/en/latest/guides/writing-pyproject-toml/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pypdf-docs": {
+  "url": "https://pypdf.readthedocs.io/en/stable/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pytest": {
+  "url": "https://docs.pytest.org/en/stable/",
+  "lessons": 6,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pytest-fixtures": {
+  "url": "https://docs.pytest.org/en/stable/how-to/fixtures.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "python-jsonschema": {
+  "url": "https://python-jsonschema.readthedocs.io/en/stable/",
+  "lessons": 6,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pytorch-amp": {
+  "url": "https://docs.pytorch.org/docs/stable/amp.html",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pytorch-buildmodel": {
+  "url": "https://docs.pytorch.org/tutorials/beginner/basics/buildmodel_tutorial.html",
+  "lessons": 7,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pytorch-autograd": {
+  "url": "https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pytorch-cuda": {
+  "url": "https://docs.pytorch.org/docs/stable/notes/cuda.html",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pytorch-data": {
+  "url": "https://docs.pytorch.org/tutorials/beginner/basics/data_tutorial.html",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pytorch-docs": {
+  "url": "https://docs.pytorch.org/docs/stable/index.html",
+  "lessons": 5,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pytorch-mha": {
+  "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.MultiheadAttention.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pytorch-optim": {
+  "url": "https://docs.pytorch.org/docs/stable/optim.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pytorch-nn": {
+  "url": "https://docs.pytorch.org/docs/stable/nn.html",
+  "lessons": 5,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pytorch-optimization": {
+  "url": "https://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pytorch-saveload": {
+  "url": "https://docs.pytorch.org/tutorials/beginner/basics/saveloadrun_tutorial.html",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pytorch-sdpa": {
+  "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.functional.scaled_dot_product_attention.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pytorch-tensors": {
+  "url": "https://docs.pytorch.org/tutorials/beginner/basics/tensorqs_tutorial.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pytorch-tutorials": {
+  "url": "https://docs.pytorch.org/tutorials/",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "pytorch-transformer": {
+  "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.Transformer.html",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "qdrant-docs": {
+  "url": "https://qdrant.tech/documentation/",
+  "lessons": 6,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "qlora-paper": {
+  "url": "https://arxiv.org/abs/2305.14314",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "rag-paper": {
+  "url": "https://arxiv.org/abs/2005.11401",
+  "lessons": 5,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "rag-survey": {
+  "url": "https://arxiv.org/abs/2312.10997",
+  "lessons": 19,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "react-paper": {
+  "url": "https://arxiv.org/abs/2210.03629",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "ragas-paper": {
+  "url": "https://arxiv.org/abs/2309.15217",
+  "lessons": 11,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "red-team-lm-paper": {
+  "url": "https://arxiv.org/abs/2202.03286",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "redis-caching": {
+  "url": "https://redis.io/docs/latest/develop/data-types/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "redis-docs": {
+  "url": "https://redis.io/docs/latest/",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "redis-expire": {
+  "url": "https://redis.io/docs/latest/commands/expire/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "resnet-paper": {
+  "url": "https://arxiv.org/abs/1512.03385",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "rfc-8594": {
+  "url": "https://www.rfc-editor.org/rfc/rfc8594.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "rfc-9745": {
+  "url": "https://www.rfc-editor.org/rfc/rfc9745.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "rfc4180": {
+  "url": "https://www.rfc-editor.org/rfc/rfc4180",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "rfc6455": {
+  "url": "https://www.rfc-editor.org/rfc/rfc6455",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "rfc6585": {
+  "url": "https://www.rfc-editor.org/rfc/rfc6585",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "rfc7519": {
+  "url": "https://www.rfc-editor.org/rfc/rfc7519",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "rfc6749": {
+  "url": "https://www.rfc-editor.org/rfc/rfc6749",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "rfc8259": {
+  "url": "https://www.rfc-editor.org/rfc/rfc8259",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "rfc8446": {
+  "url": "https://www.rfc-editor.org/rfc/rfc8446",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "rfc9110": {
+  "url": "https://www.rfc-editor.org/rfc/rfc9110",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "rfc9457": {
+  "url": "https://www.rfc-editor.org/rfc/rfc9457",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "rope-paper": {
+  "url": "https://arxiv.org/abs/2104.09864",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "rouge-paper": {
+  "url": "https://aclanthology.org/W04-1013/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "routellm-paper": {
+  "url": "https://arxiv.org/abs/2406.18665",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "rrf-paper": {
+  "url": "https://dl.acm.org/doi/10.1145/1571941.1572114",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "s3-docs": {
+  "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "safetensors": {
+  "url": "https://huggingface.co/docs/safetensors/index",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "saito-pr": {
+  "url": "https://doi.org/10.1371/journal.pone.0118432",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "saif": {
+  "url": "https://saif.google/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sbert-cross-encoder": {
+  "url": "https://sbert.net/docs/cross_encoder/usage/usage.html",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sbert-docs": {
+  "url": "https://sbert.net/",
+  "lessons": 5,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sbert-paper": {
+  "url": "https://arxiv.org/abs/1908.10084",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "scaling-laws-paper": {
+  "url": "https://arxiv.org/abs/2001.08361",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "scipy-stats": {
+  "url": "https://docs.scipy.org/doc/scipy/reference/stats.html",
+  "lessons": 8,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "scipy-ks2samp": {
+  "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ks_2samp.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sentencepiece": {
+  "url": "https://github.com/google/sentencepiece",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "site refused automated check (403)"
+ },
+ "seaborn-tutorial": {
+  "url": "https://seaborn.pydata.org/tutorial.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "seeing-theory": {
+  "url": "https://seeing-theory.brown.edu/",
+  "lessons": 13,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "selfcheckgpt-paper": {
+  "url": "https://arxiv.org/abs/2303.08896",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "self-instruct-paper": {
+  "url": "https://arxiv.org/abs/2212.10560",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "semver": {
+  "url": "https://semver.org/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "shap-paper": {
+  "url": "https://arxiv.org/abs/1705.07874",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-clustering": {
+  "url": "https://scikit-learn.org/stable/modules/clustering.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-cosine": {
+  "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.pairwise.cosine_similarity.html",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-cv": {
+  "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+  "lessons": 6,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-ensemble": {
+  "url": "https://scikit-learn.org/stable/modules/ensemble.html",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-dummy": {
+  "url": "https://scikit-learn.org/stable/modules/model_evaluation.html#dummy-estimators",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-decomposition": {
+  "url": "https://scikit-learn.org/stable/modules/decomposition.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-learning-curve": {
+  "url": "https://scikit-learn.org/stable/modules/learning_curve.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-metrics": {
+  "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+  "lessons": 14,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-feature-extraction": {
+  "url": "https://scikit-learn.org/stable/modules/feature_extraction.html",
+  "lessons": 5,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-feature-selection": {
+  "url": "https://scikit-learn.org/stable/modules/feature_selection.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-grid": {
+  "url": "https://scikit-learn.org/stable/modules/grid_search.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-group-split": {
+  "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GroupShuffleSplit.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-getting-started": {
+  "url": "https://scikit-learn.org/stable/getting_started.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-hashing": {
+  "url": "https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.HashingVectorizer.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-guide": {
+  "url": "https://scikit-learn.org/stable/user_guide.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-impute": {
+  "url": "https://scikit-learn.org/stable/modules/impute.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-inspection": {
+  "url": "https://scikit-learn.org/stable/modules/permutation_importance.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-kappa": {
+  "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.cohen_kappa_score.html",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-linear": {
+  "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+  "lessons": 5,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-neighbors": {
+  "url": "https://scikit-learn.org/stable/modules/neighbors.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-nn": {
+  "url": "https://scikit-learn.org/stable/modules/neighbors.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-permutation": {
+  "url": "https://scikit-learn.org/stable/modules/permutation_importance.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-pipeline": {
+  "url": "https://scikit-learn.org/stable/modules/compose.html",
+  "lessons": 6,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-preprocessing": {
+  "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-pitfalls": {
+  "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-svm": {
+  "url": "https://scikit-learn.org/stable/modules/svm.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-tfidf": {
+  "url": "https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-tree": {
+  "url": "https://scikit-learn.org/stable/modules/tree.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sklearn-visualizations": {
+  "url": "https://scikit-learn.org/stable/visualizations.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sleeper-agents-paper": {
+  "url": "https://arxiv.org/abs/2401.05566",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "slp3": {
+  "url": "https://web.stanford.edu/~jurafsky/slp3/",
+  "lessons": 8,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sutton-barto": {
+  "url": "http://incompleteideas.net/book/the-book-2nd.html",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "curl exit 6"
+ },
+ "spacy-features": {
+  "url": "https://spacy.io/usage/linguistic-features",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "slsa": {
+  "url": "https://slsa.dev/",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "spark-docs": {
+  "url": "https://spark.apache.org/docs/latest/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "speculative-decoding-paper": {
+  "url": "https://arxiv.org/abs/2211.17192",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "spinningup": {
+  "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sqlalchemy": {
+  "url": "https://docs.sqlalchemy.org/en/20/tutorial/index.html",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sqlite-fts5": {
+  "url": "https://www.sqlite.org/fts5.html",
+  "lessons": 4,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sre-alerting-slos": {
+  "url": "https://sre.google/workbook/alerting-on-slos/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sre-monitoring": {
+  "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+  "lessons": 10,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sre-overload": {
+  "url": "https://sre.google/sre-book/handling-overload/",
+  "lessons": 5,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "t5-paper": {
+  "url": "https://arxiv.org/abs/1910.10683",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "sse-spec": {
+  "url": "https://html.spec.whatwg.org/multipage/server-sent-events.html",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "tiktoken": {
+  "url": "https://github.com/openai/tiktoken",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "site refused automated check (403)"
+ },
+ "tacotron2-paper": {
+  "url": "https://arxiv.org/abs/1712.05884",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "tesseract-docs": {
+  "url": "https://tesseract-ocr.github.io/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "toolformer-paper": {
+  "url": "https://arxiv.org/abs/2302.04761",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "trl-docs": {
+  "url": "https://huggingface.co/docs/trl/index",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "vllm-paper": {
+  "url": "https://arxiv.org/abs/2309.06180",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "twelve-factor-config": {
+  "url": "https://12factor.net/config",
+  "lessons": 6,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "twelve-factor": {
+  "url": "https://12factor.net/",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "truthfulqa-paper": {
+  "url": "https://arxiv.org/abs/2109.07958",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "ulmfit-paper": {
+  "url": "https://arxiv.org/abs/1801.06146",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "uv": {
+  "url": "https://docs.astral.sh/uv/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "vllm-docs": {
+  "url": "https://docs.vllm.ai/en/latest/",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "zero-shot-cot-paper": {
+  "url": "https://arxiv.org/abs/2205.11916",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "w3c-trace-context": {
+  "url": "https://www.w3.org/TR/trace-context/",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "temporal-workflow-exec": {
+  "url": "https://docs.temporal.io/workflow-execution",
+  "lessons": 3,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "w3c-xml": {
+  "url": "https://www.w3.org/TR/xml/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "webrtc": {
+  "url": "https://webrtc.org/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "wavenet-paper": {
+  "url": "https://arxiv.org/abs/1609.03499",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "whisper-paper": {
+  "url": "https://arxiv.org/abs/2212.04356",
+  "lessons": 5,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "word2vec-paper": {
+  "url": "https://arxiv.org/abs/1301.3781",
+  "lessons": 2,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "zero-paper": {
+  "url": "https://arxiv.org/abs/1910.02054",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ },
+ "xgboost-docs": {
+  "url": "https://xgboost.readthedocs.io/en/stable/",
+  "lessons": 1,
+  "status": "unreachable",
+  "detail": "proxy CONNECT 403"
+ }
+}
